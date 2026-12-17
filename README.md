@@ -4,7 +4,12 @@
 
 ## Program description
 
-By opting in to the Carter Counseling & Consulting PLLC SMS program, you agree to receive customer care text messages from us. These messages may include appointment scheduling, appointment reminders, and other service-related updates.
+By opting in to receive SMS messages from Carter Counseling and Consulting PLLC, you agree to receive customer care messages.
+
+Message frequency: Message frequency may vary. On average, 1-2 messages per month.
+Opt-out: Reply STOP to unsubscribe at any time.
+Help: Reply HELP for assistance.
+Privacy Policy: https://github.com/gotoconnecttestuser-arch/Carter_Counseling_-_Consulting_PP
 
 ## Consent
 
