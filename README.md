@@ -6,10 +6,17 @@
 
 By opting in to receive SMS messages from Carter Counseling and Consulting PLLC, you agree to receive customer care messages.
 
-Message frequency: Message frequency may vary. On average, 1-2 messages per month.
-Opt-out: Reply STOP to unsubscribe at any time.
-Help: Reply HELP for assistance.
-Privacy Policy: https://github.com/gotoconnecttestuser-arch/Carter_Counseling_-_Consulting_PP
+Message frequency:
+Message frequency may vary. On average, 1-2 messages per month.
+
+Opt-out instructions:
+You can opt out of SMS messages at any time by replying STOP.
+
+Help instructions:
+For help, reply HELP.
+
+Privacy Policy:
+https://github.com/gotoconnecttestuser-arch/Carter_Counseling_-_Consulting_PP
 
 ## Consent
 
